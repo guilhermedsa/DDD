@@ -1,2 +1,1 @@
-# DDD
-P.A.S DDD
+# ddd
